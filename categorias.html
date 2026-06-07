@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - Categorías</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menú Superior -->
+    <header class="navbar">
+        <div class="logo">Nova</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="categorias.html" class="nav-link active">Categorías</a>
+            <a href="concentracion.html" class="nav-link">Concentración</a>
+            <a href="recursos.html" class="nav-link">Recursos</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Sección de Categorías -->
+    <main class="categories-section">
+        <header class="categories-header">
+            <h1 class="categories-title">Áreas de Aprendizaje</h1>
+            <p class="categories-subtitle">Selecciona una disciplina para acceder a su biblioteca de recursos seleccionados.</p>
+        </header>
+
+        <!-- Rejilla de Categorías con Enlaces Inteligentes -->
+        <div class="categories-grid">
+            
+            <!-- Arte -->
+            <a href="recursos.html?filtro=arte" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Arte.jpg" alt="Arte">
+                </div>
+                <div class="category-info">
+                    <h3>Arte</h3>
+                    <p>Composición visual, estética e historia.</p>
+                </div>
+            </a>
+
+            <!-- Música -->
+            <a href="recursos.html?filtro=musica" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Musica.jpg" alt="Música">
+                </div>
+                <div class="category-info">
+                    <h3>Música</h3>
+                    <p>Teoría musical, ritmos y paisajes sonoros.</p>
+                </div>
+            </a>
+
+            <!-- Idiomas -->
+            <a href="recursos.html?filtro=idiomas" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Idiomas.jpg" alt="Idiomas">
+                </div>
+                <div class="category-info">
+                    <h3>Idiomas</h3>
+                    <p>Estructura lingüística y conversación.</p>
+                </div>
+            </a>
+
+            <!-- Fotografía -->
+            <a href="recursos.html?filtro=fotografia" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Fotografia.jpg" alt="Fotografía">
+                </div>
+                <div class="category-info">
+                    <h3>Fotografía</h3>
+                    <p>Iluminación, encuadre y revelado digital.</p>
+                </div>
+            </a>
+
+            <!-- Escritura -->
+            <a href="recursos.html?filtro=escritura" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Filosofia.jpg" alt="Escritura">
+                </div>
+                <div class="category-info">
+                    <h3>Escritura</h3>
+                    <p>Narrativa, poesía y redacción creativa.</p>
+                </div>
+            </a>
+
+            <!-- Filosofía -->
+            <a href="recursos.html?filtro=filosofia" class="category-card">
+                <div class="category-img-wrapper">
+                    <img src="Escritura.jpg" alt="Filosofía">
+                </div>
+                <div class="category-info">
+                    <h3>Filosofía</h3>
+                    <p>Pensamiento crítico e historia de las ideas.</p>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+</body>
+</html>

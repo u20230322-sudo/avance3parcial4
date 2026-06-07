@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Nova</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="categorias.html" class="nav-link">Categorías</a>
+            <a href="concentracion.html" class="nav-link">Concentración</a>
+            <a href="recursos.html" class="nav-link">Recursos</a>
+            <a href="contacto.html" class="nav-link active">Contacto</a>
+        </nav>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main class="contact-container">
+        <div class="contact-grid">
+            
+            <div class="contact-info-panel">
+                <span class="contact-tag">Conectemos</span>
+                <h1 class="contact-main-title">¿Tienes alguna pregunta o propuesta?</h1>
+                <p class="contact-description">Estamos aquí para ayudarte a transformar tu entorno digital. Escríbenos directamente o búscanos en nuestras plataformas creativas.</p>
+                
+                <div class="general-info">
+                    <div class="info-group">
+                        <span>Correo general</span>
+                        <p>hola@nova-learning.com</p>
+                    </div>
+                    <div class="info-group">
+                        <span>Soporte</span>
+                        <p>soporte@nova-learning.com</p>
+                    </div>
+                </div>
+
+                <div class="social-networks">
+                    <span>Plataformas</span>
+                    <div class="social-links">
+                        <a href="#" target="_blank" class="social-link-item">Behance</a>
+                        <a href="#" target="_blank" class="social-link-item">Instagram</a>
+                        <a href="#" target="_blank" class="social-link-item">LinkedIn</a>
+                        <a href="#" target="_blank" class="social-link-item">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-panel">
+                <form action="#" method="POST" class="minimal-form">
+                    
+                    <div class="form-field">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" placeholder="¿En qué te podemos colaborar?">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="form-submit-btn">Enviar mensaje</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
